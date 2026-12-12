@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fozilov Muhammadiy — Portfolio</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <!-- Kirish (Welcome) Animatsiyasi -->
+  <div class="welcome-overlay" id="welcomeOverlay" onclick="this.classList.add('hide')">
+    <div class="welcome-glow"></div>
+    <div class="welcome-content">
+      <span class="welcome-tag">Rasmiy Portfolio</span>
+      <h2 class="welcome-title">Fozilov Muhammadiyning portfoliosiga xush kelibsiz!</h2>
+      <div class="welcome-loader">
+        <div class="welcome-loader-bar"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="bg-mesh"></div>
+  <div class="bg-grid"></div>
+
+  <header>
+    <div class="container nav-wrap">
+      <a href="#top" class="brand" id="navBrand">Fozilov Muhammadiy</a>
+      <nav>
+        <a href="#about">Men haqimda</a>
+        <a href="#achievements">Yutuqlar &amp; O'rganilganlar</a>
+        <a href="#projects">Saytlarim</a>
+        <a href="#contact">Aloqa</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <div class="container">
+      <section class="hero reveal">
+        <div>
+          <div class="badge-row">
+            <span class="badge" id="heroYearBadge">2010-yil</span>
+            <span class="badge" id="heroExpBadge">1 yillik o'quv tajriba</span>
+            <span class="badge" id="heroProjBadge">1000+ loyiha</span>
+          </div>
+          <h1 id="heroName">Fozilov Muhammadiy</h1>
+          <p class="hero-desc" id="heroBio">
+            Men Frontend yo'nalishidagi 30 dan ortiq texnologiyalarni, shuningdek PHP, MySQL va phpMyAdmin bilan ishlashni o'rgangan dasturchiman. 1000 dan ortiq proyektlar yaratganman va har bir saytga jonli animatsiya hamda zamonaviy ko'rinish berishni yoqtiraman.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">Saytlarimni ko'rish</a>
+            <a href="#contact" class="btn btn-outline">Bog'lanish</a>
+          </div>
+        </div>
+
+        <div class="avatar-stage">
+          <div class="avatar-3d-card" id="avatar3dCard" title="Kursor olib boring yoki 2 marta bosing">
+            <img id="profileImg" src="./photo_2026-12-12_19-07-30.jpg" alt="Fozilov Muhammadiy" />
+          </div>
+          <p class="avatar-hint">Kursor olib boring: 3D &amp; tiniq ko'rinish • 2 marta bosing: Admin Panel</p>
+        </div>
+      </section>
+
+      <div class="stats-grid reveal">
+        <div class="stat-card">
+          <div class="stat-num" id="statProjects">1000+</div>
+          <div class="stat-label">Yaratilgan proyektlar</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num" id="statTech">30+</div>
+          <div class="stat-label">Frontend texnologiyalar</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num" id="statExp">1 yil</div>
+          <div class="stat-label">O'quv tajribasi</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num" id="statDb">PHP / MySQL</div>
+          <div class="stat-label">Baza &amp; phpMyAdmin</div>
+        </div>
+      </div>
+
+      <section id="about" class="reveal">
+        <div class="section-head">
+          <h2 class="section-title">Men haqimda</h2>
+          <p class="section-sub">Qisqacha ma'lumot va texnik yo'nalishim</p>
+        </div>
+        <div class="glass-box">
+          <p id="aboutText">
+            Ismim Fozilov Muhammadiy, 2010-yilda tug'ilganman. 1 yillik o'quv tajribam davomida 1000 dan ortiq amaliy va o'quv loyihalarini bajardim. Frontend sohasidagi 30 dan ziyod texnologiyalarni o'zlashtirganman hamda backend va ma'lumotlar bazasi yo'nalishida PHP, MySQL va phpMyAdmin bilan ishlash ko'nikmalariga egaman.
+          </p>
+        </div>
+      </section>
+
+      <section id="achievements" class="reveal">
+        <div class="section-head">
+          <h2 class="section-title">Yutuqlarim va o'rgangan narsalarim</h2>
+          <p class="section-sub">Erishilgan natijalar, 30+ Frontend texnologiyalari hamda PHP, MySQL va phpMyAdmin</p>
+        </div>
+        <div class="two-col">
+          <div class="glass-box">
+            <h3>Yutuqlarim</h3>
+            <ul class="list-styled" id="achievementsList"></ul>
+          </div>
+          <div class="glass-box">
+            <h3>O'rgangan texnologiyalarim (30+ Frontend, PHP, MySQL, phpMyAdmin)</h3>
+            <ul class="list-styled" id="learnedList"></ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="reveal">
+        <div class="section-head">
+          <h2 class="section-title">Men yasagan saytlar (fozilovvvv)</h2>
+          <p class="section-sub">Tayyor veb-loyihalarim va havolalari</p>
+        </div>
+        <div class="sites-grid" id="sitesGrid"></div>
+      </section>
+
+      <section id="contact" class="reveal">
+        <div class="section-head">
+          <h2 class="section-title">Aloqa</h2>
+          <p class="section-sub">Ijtimoiy tarmoqlar, telefon raqam va to'g'ridan-to'g'ri xabar yuborish</p>
+        </div>
+        <div class="contact-grid">
+          <div class="glass-box">
+            <h3 style="margin-bottom: 14px;">Bog'lanish ma'lumotlari</h3>
+            <div class="contact-item">
+              <span class="contact-label">Telegram</span>
+              <a id="contactTelegram" class="contact-link" href="https://t.me/fozilovvv077" target="_blank" rel="noopener noreferrer">
+                https://t.me/fozilovvv077 (@fozilovvv077)
+              </a>
+            </div>
+            <div class="contact-item">
+              <span class="contact-label">Instagram</span>
+              <a id="contactInstagram" class="contact-link" href="https://instagram.com/kudratbekovich_077" target="_blank" rel="noopener noreferrer">
+                https://instagram.com/kudratbekovich_077 (@kudratbekovich_077)
+              </a>
+            </div>
+            <div class="contact-item">
+              <span class="contact-label">Telefon raqam</span>
+              <a id="contactPhone" class="contact-link" href="tel:+998918767066">
+                +998918767066
+              </a>
+            </div>
+          </div>
+
+          <div class="glass-box">
+            <h3 style="margin-bottom: 14px;">Xabar yuborish</h3>
+            <form id="contactForm">
+              <div class="form-group">
+                <label for="senderFirstName">Ismingiz</label>
+                <input type="text" id="senderFirstName" class="form-control" placeholder="Ismingizni kiriting" required />
+              </div>
+              <div class="form-group">
+                <label for="senderLastName">Familiyangiz</label>
+                <input type="text" id="senderLastName" class="form-control" placeholder="Familiyangizni kiriting" required />
+              </div>
+              <div class="form-group">
+                <label for="senderPhone">Telefon raqamingiz</label>
+                <input type="tel" id="senderPhone" class="form-control" placeholder="+998 90 123 45 67" required />
+              </div>
+              <div class="form-group">
+                <label for="senderMessage">Xabar</label>
+                <textarea id="senderMessage" class="form-control" placeholder="Xabaringizni yozing..." required></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary" style="width: 100%;">Xabar yuborish</button>
+              <div id="contactStatus" class="status-msg"></div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>© <span id="footerYear">2026</span> Fozilov Muhammadiy — Barcha huquqlar himoyalangan.</p>
+    </div>
+  </footer>
+
+  <!-- Login Modal -->
+  <div class="modal-backdrop" id="loginModal">
+    <div class="modal-box small">
+      <div class="modal-header">
+        <h3>Admin Kirish</h3>
+        <button class="close-btn" id="closeLoginBtn">✕</button>
+      </div>
+      <form id="loginForm">
+        <div class="form-group">
+          <label for="adminLoginInput">Login</label>
+          <input type="text" id="adminLoginInput" class="form-control" placeholder="Loginni kiriting" required />
+        </div>
+        <div class="form-group">
+          <label for="adminPassInput">Parol</label>
+          <input type="password" id="adminPassInput" class="form-control" placeholder="Parolni kiriting" required />
+        </div>
+        <button type="submit" class="btn btn-primary" style="width: 100%;">Kirish</button>
+        <div id="loginError" class="status-msg" style="color: var(--danger);"></div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Admin Panel Modal -->
+  <div class="modal-backdrop" id="adminModal">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h3>Admin Panel — Boshqaruv</h3>
+        <button class="close-btn" id="closeAdminBtn">✕</button>
+      </div>
+
+      <div class="admin-tabs">
+        <button class="tab-btn active" data-tab="tabProfile">Asosiy ma'lumotlar</button>
+        <button class="tab-btn" data-tab="tabSites">Saytlar</button>
+        <button class="tab-btn" data-tab="tabAch">Yutuq &amp; O'rganilganlar</button>
+        <button class="tab-btn" data-tab="tabMessages">Kelgan xabarlar (<span id="msgCountBadge">0</span>)</button>
+      </div>
+
+      <!-- 1. Asosiy ma'lumotlar -->
+      <div class="admin-panel-section active" id="tabProfile">
+        <div class="form-group">
+          <label for="editName">Ism Familiya</label>
+          <input type="text" id="editName" class="form-control" />
+        </div>
+        <div class="two-col">
+          <div class="form-group">
+            <label for="editBirthYear">Tug'ilgan yil</label>
+            <input type="text" id="editBirthYear" class="form-control" />
+          </div>
+          <div class="form-group">
+            <label for="editExp">Tajriba</label>
+            <input type="text" id="editExp" class="form-control" />
+          </div>
+        </div>
+        <div class="two-col">
+          <div class="form-group">
+            <label for="editProjectsCount">Proyektlar soni</label>
+            <input type="text" id="editProjectsCount" class="form-control" />
+          </div>
+          <div class="form-group">
+            <label for="editFontSize">Shrift hajmi (px, masalan: 16)</label>
+            <input type="number" id="editFontSize" class="form-control" min="13" max="22" />
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="editBio">Qisqacha ma'lumot</label>
+          <textarea id="editBio" class="form-control"></textarea>
+        </div>
+        <div class="two-col">
+          <div class="form-group">
+            <label for="editTelegram">Telegram havola</label>
+            <input type="text" id="editTelegram" class="form-control" />
+          </div>
+          <div class="form-group">
+            <label for="editInstagram">Instagram havola</label>
+            <input type="text" id="editInstagram" class="form-control" />
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="editPhone">Telefon raqam</label>
+          <input type="text" id="editPhone" class="form-control" />
+        </div>
+        <div class="form-group">
+          <label for="editPhotoFile">Qurilmadan yangi rasm yuklash</label>
+          <input type="file" id="editPhotoFile" class="form-control" accept="image/*" />
+        </div>
+        <button type="button" class="btn btn-primary" id="saveProfileBtn">O'zgarishlarni saqlash</button>
+        <span id="profileSavedMsg" class="status-msg" style="margin-left: 12px; color: var(--success);"></span>
+      </div>
+
+      <!-- 2. Saytlar -->
+      <div class="admin-panel-section" id="tabSites">
+        <div class="two-col" style="margin-bottom: 14px;">
+          <input type="text" id="newSiteTitle" class="form-control" placeholder="Sayt nomi (masalan: fozilovvvv)" />
+          <input type="url" id="newSiteUrl" class="form-control" placeholder="https://..." />
+        </div>
+        <button type="button" class="btn btn-primary btn-sm" id="addSiteBtn" style="margin-bottom: 16px;">+ Sayt qo'shish</button>
+        <div id="adminSitesList"></div>
+      </div>
+
+      <!-- 3. Yutuqlar va o'rganilganlar -->
+      <div class="admin-panel-section" id="tabAch">
+        <h4 style="margin-bottom: 8px;">Yangi yutuq qo'shish</h4>
+        <div style="display: flex; gap: 8px; margin-bottom: 14px;">
+          <input type="text" id="newAchInput" class="form-control" placeholder="Yangi yutuq matni..." />
+          <button type="button" class="btn btn-primary btn-sm" id="addAchBtn">Qo'shish</button>
+        </div>
+        <div id="adminAchList" style="margin-bottom: 20px;"></div>
+
+        <h4 style="margin-bottom: 8px;">Yangi o'rganilgan texnologiya / bo'lim qo'shish</h4>
+        <div style="display: flex; gap: 8px; margin-bottom: 14px;">
+          <input type="text" id="newLearnedInput" class="form-control" placeholder="Masalan: Next.js, TypeScript, MySQL..." />
+          <button type="button" class="btn btn-primary btn-sm" id="addLearnedBtn">Qo'shish</button>
+        </div>
+        <div id="adminLearnedList"></div>
+      </div>
+
+      <!-- 4. Kelgan xabarlar -->
+      <div class="admin-panel-section" id="tabMessages">
+        <div id="adminMessagesList"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="./index.js"></script>
+</body>
+</html>
